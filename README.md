@@ -178,6 +178,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Abound V4 Overlay](https://apis.io/overlays/abound/abound-v4-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Abound API Rules](https://apis.io/rules/abound/abound-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
