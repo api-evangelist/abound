@@ -76,7 +76,7 @@ Abound was a US tax-compliance API company for platforms, marketplaces and finte
 
 Everything profiled for Abound is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/abound/](https://apis.io/providers/abound/)** — or go straight to one of the APIs or properties below.
 
-### APIs (14)
+### APIs (13)
 
 - [Abound 1099-INT API](https://apis.io/apis/abound/abound-1099-int-api/) — The 1099-INT API from Abound — 6 operation(s) for 1099-int.
 - [Abound 1099-K API](https://apis.io/apis/abound/abound-1099-k-api/) — The 1099-K API from Abound — 6 operation(s) for 1099-k.
@@ -91,7 +91,6 @@ Everything profiled for Abound is published on APIs.io rather than in this repos
 - [Abound W-8BEN API](https://apis.io/apis/abound/abound-w-8ben-api/) — The W-8BEN API from Abound — 2 operation(s) for w-8ben.
 - [Abound W-8BEN-E API](https://apis.io/apis/abound/abound-w-8ben-e-api/) — The W-8BEN-E API from Abound — 2 operation(s) for w-8ben-e.
 - [Abound W-9 API](https://apis.io/apis/abound/abound-w-9-api/) — The W-9 API from Abound — 2 operation(s) for w-9.
-- [Abound API V4 API](https://apis.io/apis/abound/abound-abound-api-v4-api/) — The Abound API V4 API from Abound — 0 operation(s) for abound api v4.
 
 ### Published properties
 
@@ -154,6 +153,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Abound Agentic Access](https://apis.io/agentic-access/abound/abound-agentic-access/)
 
+#### JSON Schema (28)
+
+The data models the API reads and writes.
+
+- [AccessTokenSchema](https://apis.io/schemas/abound/abound-access-token-schema/)
+- [EDeliveryConsentSchema](https://apis.io/schemas/abound/abound-edelivery-consent-schema/)
+- [Form1099IntCorrectRequestSchema](https://apis.io/schemas/abound/abound-form1099-int-correct-request-schema/)
+- [Form1099IntRequestSchema](https://apis.io/schemas/abound/abound-form1099-int-request-schema/)
+- [Form1099IntSchema](https://apis.io/schemas/abound/abound-form1099-int-schema/)
+- [Form1099KCorrectRequestSchema](https://apis.io/schemas/abound/abound-form1099-kcorrect-request-schema/)
+- [Form1099KRequestSchema](https://apis.io/schemas/abound/abound-form1099-krequest-schema/)
+- [Form1099KSchema](https://apis.io/schemas/abound/abound-form1099-kschema/)
+- [Form1099MiscCorrectRequestSchema](https://apis.io/schemas/abound/abound-form1099-misc-correct-request-schema/)
+- [Form1099MiscRequestSchema](https://apis.io/schemas/abound/abound-form1099-misc-request-schema/)
+- [Form1099MiscSchema](https://apis.io/schemas/abound/abound-form1099-misc-schema/)
+- [Form1099NecCorrectRequestSchema](https://apis.io/schemas/abound/abound-form1099-nec-correct-request-schema/)
+- [Form1099NecRequestSchema](https://apis.io/schemas/abound/abound-form1099-nec-request-schema/)
+- [Form1099NecSchema](https://apis.io/schemas/abound/abound-form1099-nec-schema/)
+- [MailingRequestSchema](https://apis.io/schemas/abound/abound-mailing-request-schema/)
+- [MailingSchema](https://apis.io/schemas/abound/abound-mailing-schema/)
+- [OkSchema](https://apis.io/schemas/abound/abound-ok-schema/)
+- [TaxTreatySchema](https://apis.io/schemas/abound/abound-tax-treaty-schema/)
+- [TinVerificationRequestSchema](https://apis.io/schemas/abound/abound-tin-verification-request-schema/)
+- [TinVerificationSchema](https://apis.io/schemas/abound/abound-tin-verification-schema/)
+- [UserRequestSchema](https://apis.io/schemas/abound/abound-user-request-schema/)
+- [UserSchema](https://apis.io/schemas/abound/abound-user-schema/)
+- [W8BenERequestSchema](https://apis.io/schemas/abound/abound-w8-ben-erequest-schema/)
+- [W8BenESchema](https://apis.io/schemas/abound/abound-w8-ben-eschema/)
+- [W8BenRequestSchema](https://apis.io/schemas/abound/abound-w8-ben-request-schema/)
+- …and 3 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Abound Context](https://apis.io/jsonld/abound/abound-context/)
+
 #### Collections (13)
 
 Postman and Open Collection request collections.
@@ -196,6 +232,7 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://withabound.com)
+- [Status](https://status.withabound.com/)
 
 ## API Evangelist rating
 
